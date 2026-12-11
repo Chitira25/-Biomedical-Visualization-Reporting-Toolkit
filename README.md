@@ -1,4 +1,4 @@
-# Neura-Med AI — Biomedical Visualization & Reporting Toolkit
+# Biomedical Visualization & Reporting Toolkit
 
 A reusable, object-oriented MATLAB toolkit for building professional biomedical
 dashboards, signal/image viewers, clinical reports, and publication-quality
@@ -13,7 +13,7 @@ product**
 
 ## Why this exists
 
-Every Neura-Med AI project (Neurix EEG stress classification, ECG analysis,
+Every project ( EEG stress classification, ECG analysis,
 OcuScan retinal screening) was independently rebuilding the same dashboards,
 plots, and report generators. This toolkit centralizes that work into one
 versioned, testable, themeable component library so every product looks and
